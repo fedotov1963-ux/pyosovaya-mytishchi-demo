@@ -78,7 +78,7 @@ p.sub{color:var(--muted);margin-bottom:30px;max-width:640px;text-align:center;ma
 .breed-btn:hover{border-color:var(--accent)}
 .breed-btn.on{border-color:var(--accent);background:#e8f0fa;font-weight:600}
 .breed-show{background:var(--card);border:1.5px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
-.breed-show img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top}
+.breed-show img{display:block;max-width:100%;height:auto;max-height:620px;margin:0 auto}
 .breed-cap{padding:14px 18px;font-size:14px;color:var(--muted)}
 .breed-cap b{color:var(--text)}
 
@@ -241,7 +241,7 @@ footer{padding:26px 0 100px;text-align:center;color:var(--muted);font-size:13px}
   <div class="breeds">
     <div class="breed-list" id="breed-list"></div>
     <figure class="breed-show">
-      <img id="breed-img" src="assets/work-spitz.webp" alt="Работа грумера с померанским шпицем">
+      <img id="breed-img" src="assets/work-spitz.webp?v=2" alt="Работа грумера с померанским шпицем">
       <figcaption class="breed-cap" id="breed-cap"><b>Померанский шпиц</b> - модельная стрижка, купание и укладка</figcaption>
     </figure>
   </div>
@@ -472,15 +472,15 @@ footer{padding:26px 0 100px;text-align:center;color:var(--muted);font-size:13px}
 
   /* породы */
   var BREEDS = [
-    ['Померанский шпиц','assets/work-spitz.webp','модельная стрижка, купание и укладка'],
-    ['Корги','assets/work-corgi.webp','подчистка по стандарту породы'],
-    ['Йоркширский терьер','assets/work-york.webp','модельная стрижка'],
-    ['Пудель','assets/work-poodle.webp','гигиена и стрижка'],
-    ['Мопс','assets/work-pug.webp','линька и чистка складок'],
-    ['Ши-тцу','assets/work-shihtzu.webp','длинная шерсть и бантики'],
-    ['Мальтипу','assets/work-maltipu.webp','комплексная стрижка'],
-    ['Чихуахуа','assets/work-chih.webp','гигиена и купание'],
-    ['Французский бульдог','assets/work-bulldog.webp','линька и уход за шерстью']
+    ['Померанский шпиц','assets/work-spitz.webp?v=2','модельная стрижка, купание и укладка'],
+    ['Корги','assets/work-corgi.webp?v=2','подчистка по стандарту породы'],
+    ['Йоркширский терьер','assets/work-york.webp?v=2','модельная стрижка'],
+    ['Пудель','assets/work-poodle.webp?v=2','гигиена и стрижка'],
+    ['Мопс','assets/work-pug.webp?v=2','линька и чистка складок'],
+    ['Ши-тцу','assets/work-shihtzu.webp?v=2','длинная шерсть и бантики'],
+    ['Мальтипу','assets/work-maltipu.webp?v=2','комплексная стрижка'],
+    ['Чихуахуа','assets/work-chih.webp?v=2','гигиена и купание'],
+    ['Шиба-ину','assets/work-bulldog.webp?v=2','вычесывание подшёрстка']
   ];
   var list = document.getElementById('breed-list');
   var img = document.getElementById('breed-img');
