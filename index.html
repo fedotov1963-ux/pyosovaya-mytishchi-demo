@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/logo.webp">
+<title>Зоосалон «Пёсовая» - груминг для собак и кошек в Мытищах</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@600;700;800&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef2f7; --card:#ffffff; --line:#dbe4ee;
+  --text:#1d2733; --muted:#5c6b7a;
+  --accent:#1f5fa8; --accent-ink:#ffffff; --accent2:#e8a33d;
+  --radius:22px;
+  --shadow:0 10px 34px rgba(31,95,168,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{overflow-x:hidden;font-family:'Golos Text',sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+h1,h2,h3{font-family:'Alegreya',serif;font-weight:700;line-height:1.2}
+img{display:block}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+section{padding:62px 0}
+a{color:var(--accent)}
+
+/* шапка */
+.top{position:sticky;top:0;z-index:40;background:rgba(238,242,247,.92);backdrop-filter:blur(8px);border-bottom:1.5px solid var(--line)}
+.top-in{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--text)}
+.brand img{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:#fff;object-fit:cover}
+.brand b{font-family:'Alegreya',serif;font-size:23px;font-weight:800;display:block;line-height:1.1}
+.brand small{font-size:12px;color:var(--muted)}
+.top-phone{font-size:16px;font-weight:600;color:var(--text);text-decoration:none;margin-right:14px}
+.btn{display:inline-block;padding:12px 24px;border-radius:999px;background:var(--accent);color:var(--accent-ink);font-weight:600;font-size:15px;text-decoration:none;border:none;cursor:pointer;font-family:inherit;transition:transform .15s ease,box-shadow .15s ease}
+.btn:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(31,95,168,.25)}
+.btn.ghost{background:#fff;border:1.5px solid var(--accent);color:var(--accent)}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding:44px 0 56px}
+.hero>div:first-child{text-align:center}
+.badge{display:inline-flex;gap:8px;align-items:center;background:var(--card);border:1.5px solid var(--line);border-radius:999px;padding:7px 16px;font-size:13.5px;color:var(--muted);margin-bottom:18px}
+.badge b{color:var(--accent)}
+.hero h1{font-size:44px;margin-bottom:14px;text-align:center}
+.hero h1 em{color:var(--accent);font-style:normal}
+.hero p.lead{font-size:16.5px;color:var(--muted);margin-bottom:24px;max-width:520px;margin-left:auto;margin-right:auto;text-align:center}
+.hero-photo{position:relative;border-radius:var(--radius);overflow:hidden;background:var(--card);border:1.5px solid var(--line);box-shadow:var(--shadow)}
+.hero-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center}
+.hero-photo figcaption{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.92);border-radius:999px;padding:6px 14px;font-size:12.5px;color:var(--muted)}
+
+/* запись */
+.book{background:var(--card);border:1.5px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+.book h3{font-size:20px;margin-bottom:4px;text-align:center}
+.book .who{font-size:13.5px;color:var(--muted);margin-bottom:14px;text-align:center}
+.book .who b{color:var(--accent)}
+.book-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.book select,.book input{width:100%;padding:11px 12px;border-radius:12px;border:1.5px solid var(--line);background:#fff;color:var(--text);font-size:14.5px;font-family:inherit}
+.book select:focus,.book input:focus{outline:none;border-color:var(--accent)}
+.book .full{grid-column:1/-1}
+.preview{background:var(--bg);border:1.5px dashed var(--line);border-radius:12px;padding:12px;font-size:13.5px;color:var(--muted);margin-top:12px;min-height:52px}
+.book-actions{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+
+/* заголовки секций */
+h2.title{font-size:32px;margin-bottom:8px;text-align:center}
+p.sub{color:var(--muted);margin-bottom:30px;max-width:640px;text-align:center;margin-left:auto;margin-right:auto}
+
+/* услуги */
+.chips{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.chip{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:14px 16px;font-size:14.5px}
+.chip b{color:var(--accent)}
+
+/* породы - фирменный ход */
+.breeds{display:grid;grid-template-columns:320px 1fr;gap:24px;align-items:start}
+.breed-list{display:flex;flex-direction:column;gap:8px}
+.breed-btn{text-align:left;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:11px 16px;font-size:15px;font-family:inherit;color:var(--text);cursor:pointer;transition:border-color .15s ease,background .15s ease}
+.breed-btn:hover{border-color:var(--accent)}
+.breed-btn.on{border-color:var(--accent);background:#e8f0fa;font-weight:600}
+.breed-show{background:var(--card);border:1.5px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.breed-show img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top}
+.breed-cap{padding:14px 18px;font-size:14px;color:var(--muted)}
+.breed-cap b{color:var(--text)}
+
+/* мастер */
+.master-big{display:grid;grid-template-columns:.85fr 1.15fr;gap:26px;background:var(--card);border:1.5px solid var(--line);border-radius:var(--radius);padding:26px;align-items:center;box-shadow:var(--shadow)}
+.master-big .photo{border-radius:16px;overflow:hidden;border:1.5px solid var(--line)}
+.master-big .photo img{width:100%;height:auto;object-fit:contain}
+.master-big h3{font-size:26px;color:var(--accent);margin-bottom:4px;text-align:center}
+.master-big .m-spec{font-size:14px;font-weight:600;margin-bottom:12px;text-align:center}
+.master-big p{font-size:14.5px;color:var(--muted);margin-bottom:10px}
+
+/* салон */
+.photos{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.ph{border-radius:16px;overflow:hidden;border:1.5px solid var(--line);background:var(--card)}
+.ph img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:top}
+.ph.wide{grid-column:span 2}
+.ph.wide img{aspect-ratio:16/9;object-position:center}
+.ph figcaption{font-size:12px;color:var(--muted);padding:8px 10px}
+
+/* линька */
+.lin{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.lin .card{background:var(--card);border:1.5px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.lin .card img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center}
+.lin .card div{padding:12px 16px;font-size:14px}
+.lin .card div b{color:var(--accent)}
+
+/* обещания */
+.promises{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.promise{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:18px;font-size:14px;color:var(--muted)}
+.promise b{display:block;color:var(--text);font-size:15.5px;margin-bottom:5px;font-family:'Alegreya',serif}
+
+/* отзывы */
+.rev-head{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:26px;justify-content:center}
+.rating-pill{display:inline-flex;align-items:center;gap:10px;background:var(--card);border:1.5px solid var(--line);border-radius:999px;padding:9px 18px;font-size:15px}
+.rating-pill b{font-size:19px;color:var(--accent)}
+.rating-pill .stars{color:var(--accent2);letter-spacing:2px}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{background:var(--card);border:1.5px solid var(--line);border-radius:var(--radius);padding:20px;font-size:13.5px;color:var(--muted)}
+.rev .who{color:var(--accent);font-weight:600;font-size:13.5px;margin-top:12px}
+.rev .date{color:var(--muted);font-size:12.5px}
+
+/* faq */
+.faq{max-width:780px;margin-left:auto;margin-right:auto}
+.faq details{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:10px}
+.faq summary{cursor:pointer;font-weight:600;font-size:15px;list-style:none;position:relative;padding-right:30px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';position:absolute;right:4px;top:-2px;font-size:20px;color:var(--accent);font-weight:400}
+.faq details[open] summary::after{content:'–'}
+.faq p{margin-top:10px;color:var(--muted);font-size:14px}
+
+/* контакты */
+.contacts{display:grid;grid-template-columns:1fr 1fr;gap:26px;background:var(--card);border:1.5px solid var(--line);border-radius:var(--radius);padding:32px;box-shadow:var(--shadow)}
+.contacts h3{font-size:21px;margin-bottom:14px;color:var(--accent);text-align:center}
+.contacts p{margin-bottom:8px;font-size:15px;color:var(--muted)}
+.contacts b{color:var(--text)}
+.socials{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+footer{padding:26px 0 100px;text-align:center;color:var(--muted);font-size:13px}
+.dock{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1.5px solid var(--line);display:flex;gap:10px;justify-content:center;padding:10px;z-index:50}
+.dock a{flex:1;max-width:190px;text-align:center;padding:11px;border-radius:999px;background:var(--bg);border:1.5px solid var(--line);color:var(--text);text-decoration:none;font-size:14px;font-weight:600}
+.dock a.pri{background:var(--accent);color:#fff;border-color:var(--accent)}
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;gap:26px}
+  .chips{grid-template-columns:1fr 1fr}
+  .breeds{grid-template-columns:1fr}
+  .breed-list{flex-direction:row;flex-wrap:wrap}
+  .breed-btn{width:auto;flex:1;min-width:120px;text-align:center}
+  .reviews,.promises,.lin{grid-template-columns:1fr 1fr}
+  .contacts,.master-big{grid-template-columns:1fr}
+  .hero h1{font-size:31px}
+  .photos{grid-template-columns:1fr 1fr}
+}
+@media (max-width:600px){
+  .top-phone{display:none}
+  .brand b{font-size:19px}
+  .badge{border-radius:14px}
+  .chips,.reviews,.promises,.lin{grid-template-columns:1fr}
+  .book-grid{grid-template-columns:1fr}
+  section{padding:44px 0}
+  .dock a{max-width:none;font-size:13px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top">
+      <img src="assets/logo.webp" alt="Логотип зоосалона «Пёсовая»">
+      <span><b>«Пёсовая»</b><small>зоосалон в Мытищах</small></span>
+    </a>
+    <div>
+      <a class="top-phone" href="tel:+79267771797">+7 (926) 777-17-97</a>
+      <a class="btn" href="#zapis">Записаться</a>
+    </div>
+  </div>
+</header>
+
+<section class="wrap hero" id="top">
+  <div>
+    <div class="badge">★ <b>5,0</b> · 170 отзывов на Яндекс.Картах · 237 фото с грумингов</div>
+    <h1>Груминг для собак и кошек в Мытищах — <em>без навязанных услуг</em></h1>
+    <p class="lead">Стрижка, купание, экспресс-линька и тримминг на Тенистом бульваре, 9. Работаем ежедневно 09:00 - 20:00. Питомца можно оставить у мастера и сходить по делам.</p>
+    <form class="book" id="zapis" onsubmit="return false">
+      <h3>Онлайн-запись</h3>
+      <div class="who">Мастер: <b>Елена</b>. В отзывах хозяева пишут, что она находит подход даже к самым непоседливым питомцам.</div>
+      <div class="book-grid">
+        <select id="f-svc" class="full"></select>
+        <select id="f-pet">
+          <option>Собака</option>
+          <option>Кошка</option>
+          <option>Другой питомец</option>
+        </select>
+        <select id="f-day"></select>
+        <select id="f-time">
+          <option>09:00</option><option>10:00</option><option>11:00</option><option>12:00</option>
+          <option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option>
+          <option>17:00</option><option>18:00</option><option>19:00</option>
+        </select>
+        <input id="f-name" type="text" placeholder="Ваше имя" autocomplete="name">
+        <input id="f-phone" type="tel" placeholder="Телефон +7" autocomplete="tel" class="full">
+      </div>
+      <div class="preview" id="preview"></div>
+      <div class="book-actions">
+        <button class="btn" type="button" onclick="copyRequest()">Скопировать заявку</button>
+        <a class="btn ghost" href="tel:+79267771797">Позвонить</a>
+      </div>
+    </form>
+  </div>
+  <figure class="hero-photo">
+    <img src="assets/hero.webp" alt="Корги и померанский шпиц на столе зоосалона «Пёсовая»">
+    <figcaption>Корги и шпиц после стрижки у Елены</figcaption>
+  </figure>
+</section>
+
+<section class="wrap">
+  <h2 class="title">Что делаем</h2>
+  <p class="sub">Полный спектр услуг для собак и кошек - от гигиены до креативных стрижек.</p>
+  <div class="chips">
+    <div class="chip"><b>Стрижка собак</b> · модельная по породе и под машинку</div>
+    <div class="chip"><b>Груминг кошек</b> · стрижка, купание, вычесывание</div>
+    <div class="chip">Экспресс-линька</div>
+    <div class="chip">Тримминг</div>
+    <div class="chip">Купание на профессиональной косметике</div>
+    <div class="chip">Уборка колтунов</div>
+    <div class="chip">Чистка ушей</div>
+    <div class="chip">Подстригание когтей</div>
+    <div class="chip">Чистка зубов</div>
+    <div class="chip">Окантовка лапок</div>
+    <div class="chip">SPA-уход</div>
+    <div class="chip">Креативный груминг</div>
+    <div class="chip">Фото до и после</div>
+    <div class="chip">Принимаем со всеми животными</div>
+    <div class="chip">Можно оставить питомца и сходить по делам</div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2 class="title">Породы, с которыми работаем</h2>
+  <p class="sub">Выберите породу - покажем реальный результат из салона. Все фото сняты в «Пёсовой».</p>
+  <div class="breeds">
+    <div class="breed-list" id="breed-list"></div>
+    <figure class="breed-show">
+      <img id="breed-img" src="assets/work-spitz.webp" alt="Работа грумера с померанским шпицем">
+      <figcaption class="breed-cap" id="breed-cap"><b>Померанский шпиц</b> - модельная стрижка, купание и укладка</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2 class="title">Стоимость</h2>
+  <p class="sub">Цена зависит от породы, размера питомца и состояния шерсти. Мастер называет точную стоимость до начала работ - в отзывах хозяева отмечают, что цена приятно удивляет.</p>
+  <div class="chips" style="grid-template-columns:1fr 1fr">
+    <div class="chip"><b>Собаки</b> · стрижка, линька, тримминг - от уточнить у мастера по породе</div>
+    <div class="chip"><b>Кошки</b> · стрижка, купание, вычесывание - от уточнить у мастера</div>
+  </div>
+  <p style="margin-top:16px;font-size:14px;color:var(--muted);text-align:center">Точную цену под вашу задачу назовём при записи по телефону <a href="tel:+79267771797">+7 (926) 777-17-97</a> - до начала груминга, без сюрпризов.</p>
+</section>
+
+<section class="wrap">
+  <h2 class="title">Экспресс-линька: до и после</h2>
+  <p class="sub">Реальные кадры из салона: что остаётся от подшёрстка после визита к Елене.</p>
+  <div class="lin">
+    <figure class="card">
+      <img src="assets/lin-1.webp" alt="Бордер-колли после экспресс-линьки рядом со снятой шерстью">
+      <div><b>Бордер-колли после экспресс-линьки</b> · рядом - вся снятая шерсть</div>
+    </figure>
+    <figure class="card">
+      <img src="assets/lin-2.webp" alt="Кот после вычесывания рядом со снятой шерстью">
+      <div><b>Кот после вычесывания</b> · дома больше ни одной лишней шерстинки</div>
+    </figure>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2 class="title">Мастер</h2>
+  <p class="sub">В салоне один мастер - каждый питомец на приёме у Елены, а не «к кому попадёте».</p>
+  <div class="master-big">
+    <div class="photo"><img src="assets/master.webp" alt="Елена - мастер и владелица зоосалона «Пёсовая»"></div>
+    <div>
+      <h3>Елена</h3>
+      <div class="m-spec">Грумер зоосалона «Пёсовая»</div>
+      <p>Хозяева тревожных собак и кошек записываются именно к ней. В отзывах Елену называют «мастером с большой буквы», а её дар - «контакт с животными и талант в стрижках».</p>
+      <p>Работает спокойно и без растяжек: непоседливые питомцы дают себя стричь, мыть и вычесывать. После визита даёт рекомендации по уходу за шерстью дома.</p>
+      <p>Бонус, отмеченный в отзывах, - фотографии питомца до и после процедур.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2 class="title">Работы мастера</h2>
+  <p class="sub">Реальные фото из галереи салона на Яндекс.Картах.</p>
+  <div class="photos">
+    <figure class="ph"><img src="assets/w1.webp" alt="Шпиц с бантом после стрижки"><figcaption>Шпиц с бантом</figcaption></figure>
+    <figure class="ph"><img src="assets/w2.webp" alt="Бишон после комплексного груминга"><figcaption>Бишон</figcaption></figure>
+    <figure class="ph"><img src="assets/w3.webp" alt="Ши-тцу после стрижки"><figcaption>Ши-тцу</figcaption></figure>
+    <figure class="ph"><img src="assets/w4.webp" alt="Мальтипу в кружевном воротничке"><figcaption>Мальтипу</figcaption></figure>
+    <figure class="ph"><img src="assets/w5.webp" alt="Мальтипу после стрижки лежит на столе"><figcaption>Мальтипу после стрижки</figcaption></figure>
+    <figure class="ph"><img src="assets/bath.webp" alt="Мопс в пене во время купания"><figcaption>Купание мопса</figcaption></figure>
+    <figure class="ph"><img src="assets/w6.webp" alt="Две кошки на груминг-столе в салоне"><figcaption>Кошки - тоже наши клиенты</figcaption></figure>
+    <figure class="ph"><img src="assets/w7.webp" alt="Кошка отдыхает на диване в зале салона"><figcaption>Кошка в зале ожидания</figcaption></figure>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2 class="title">Как выглядит салон</h2>
+  <p class="sub">Светлые кабинеты на Тенистом бульваре, 9 - лифт и пандус, можно прийти с собакой.</p>
+  <div class="photos">
+    <figure class="ph wide"><img src="assets/int-1.webp" alt="Кабинет груминга с оборудованием"><figcaption>Кабинет груминга</figcaption></figure>
+    <figure class="ph"><img src="assets/int-2.webp" alt="Зал ожидания с диваном"><figcaption>Зал ожидания</figcaption></figure>
+    <figure class="ph"><img src="assets/int-3.webp" alt="Рабочее место мастера со столом и зеркалом с подсветкой"><figcaption>Рабочее место мастера</figcaption></figure>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2 class="title">Что обещаем</h2>
+  <p class="sub">Четыре простых правила, по которым работает «Пёсовая».</p>
+  <div class="promises">
+    <div class="promise"><b>Без навязанных услуг</b>Объясняем, что нужно питомцу, а что нет - хозяева отдельно благодарят за это в отзывах.</div>
+    <div class="promise"><b>Цена до начала работ</b>Точную стоимость под породу и состояние шерсти называем до груминга.</div>
+    <div class="promise"><b>Питомцу находим подход</b>Даже непоседы и кусачие клиенты уходят ухоженными - без растяжек и криков.</div>
+    <div class="promise"><b>Хозяин свободен</b>Можно оставить питомца у мастера и сходить по делам.</div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2 class="title">Отзывы хозяев</h2>
+  <div class="rev-head">
+    <div class="rating-pill"><b>5,0</b><span class="stars">★★★★★</span><span>· 170 отзывов на Яндекс.Картах</span></div>
+    <a class="btn ghost" href="https://yandex.ru/maps/org/pyosovaya/61994498159/" target="_blank" rel="noopener">Читать все отзывы</a>
+  </div>
+  <div class="reviews">
+    <div class="rev">
+      «Регулярно пользуемся услугами мастера. Все нравится, Елена прислушивается к пожеланиям по уходу, наш малыш после посещения мастера очень аккуратный, красивый и вкусно пахнет. Спасибо большое за заботу»
+      <div class="who">Tatiana O.</div><div class="date">3 августа</div>
+    </div>
+    <div class="rev">
+      «Приводили собаку на процедуру экспресс-линьки и остались в полном восторге! Мастер сотворил настоящее чудо - дома больше ни одной лишней шерстинки. Собаку отлично вычесали, помыли профессиональной косметикой (запах просто чудесный) и высушили. Питомец доволен, хозяева счастливы. Спасибо за ваш труд!»
+      <div class="who">сергей зубарев</div><div class="date">4 октября</div>
+    </div>
+    <div class="rev">
+      «Это один из самых лучших салонов для животных, в котором нам удалось побывать. Особенно хочу отметить, что никаких навязанных услуг нам не было ни предложено, ни оказано. Здесь всё прозрачно, всё доходчиво объяснили: что нужно сделать, а что нет. Цена приятно удивила!»
+      <div class="who">Анна Д.</div><div class="date">28 сентября</div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2 class="title">Вопросы и ответы</h2>
+  <div class="faq">
+    <details>
+      <summary>Как записаться?</summary>
+      <p>По телефону +7 (926) 777-17-97 или через форму на этой странице: выберите услугу, день и время - заявка скопируется готовым сообщением, останется отправить её нам любым удобным способом.</p>
+    </details>
+    <details>
+      <summary>Можно оставить питомца и уйти по делам?</summary>
+      <p>Да, это одна из самых частых похвал в отзывах: питомца оставляют у Елены, а забирают ухоженным и довольным.</p>
+    </details>
+    <details>
+      <summary>Сколько стоит груминг?</summary>
+      <p>Стоимость зависит от породы, размера и состояния шерсти. Точную цену мастер называет до начала работ - при записи или на месте, до первого среза.</p>
+    </details>
+    <details>
+      <summary>Берёте ли кошек и крупных собак?</summary>
+      <p>Да, работаем и с кошками, и с собаками любого размера - от чихуахуа до овчарок. Непосед и «кусачек» не отгоняем: Елена находит подход к любому характеру.</p>
+    </details>
+    <details>
+      <summary>Где вы находитесь и когда работаете?</summary>
+      <p>Мытищи, Тенистый бульвар, 9. Ежедневно 09:00 - 20:00, по записи. Есть парковка, лифт и пандус - можно прийти с коляской и с собакой.</p>
+    </details>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="contacts">
+    <div>
+      <h3>Контакты</h3>
+      <p><b>Адрес:</b> Мытищи, Тенистый бульвар, 9</p>
+      <p><b>Часы работы:</b> ежедневно 09:00 - 20:00, по записи</p>
+      <p><b>Телефон:</b> <a href="tel:+79267771797">+7 (926) 777-17-97</a></p>
+      <p><b>Оплата:</b> наличные, банковский перевод, СБП</p>
+      <p><b>Есть:</b> Wi-Fi, парковка, лифт, пандус</p>
+      <div class="socials">
+        <a class="btn ghost" href="https://yandex.ru/maps/org/pyosovaya/61994498159/" target="_blank" rel="noopener">Мы на Яндекс.Картах</a>
+      </div>
+    </div>
+    <div>
+      <h3>Как добраться</h3>
+      <p>Тенистый бульвар, дом 9 - ищите зоосалон «Пёсовая». Вход доступен с пандусом, в здании есть лифт. Работаем по записи - лучше позвонить или оставить заявку заранее.</p>
+      <p style="margin-top:14px"><a class="btn" href="https://yandex.ru/maps/org/pyosovaya/61994498159/" target="_blank" rel="noopener">Построить маршрут</a></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Зоосалон «Пёсовая», Мытищи · Демонстрационный сайт - показывает, как может выглядеть страница зоосалона с онлайн-записью</div>
+</footer>
+
+<div class="dock">
+  <a class="pri" href="tel:+79267771797">Позвонить</a>
+  <a href="#zapis">Скопировать заявку</a>
+</div>
+
+<script>
+(function(){
+  var SERVICES = [
+    {g:'Стрижка', items:[
+      ['Стрижка собаки (модельная по породе)',''],
+      ['Стрижка собаки под машинку',''],
+      ['Стрижка кошки',''],
+      ['Стрижка щенка','']
+    ]},
+    {g:'Уход и гигиена', items:[
+      ['Экспресс-линька',''],
+      ['Тримминг',''],
+      ['Купание на профессиональной косметике',''],
+      ['Уборка колтунов',''],
+      ['Чистка ушей',''],
+      ['Подстригание когтей',''],
+      ['Чистка зубов',''],
+      ['Окантовка лапок','']
+    ]},
+    {g:'Комплексно', items:[
+      ['Комплекс (стрижка + купание + гигиена)',''],
+      ['SPA-уход',''],
+      ['Креативный груминг',''],
+      ['Другое (уточню в сообщении)','']
+    ]}
+  ];
+  var svcSel = document.getElementById('f-svc');
+  SERVICES.forEach(function(cat){
+    var og = document.createElement('optgroup');
+    og.label = cat.g;
+    cat.items.forEach(function(it){
+      var o = document.createElement('option');
+      o.textContent = it[0];
+      og.appendChild(o);
+    });
+    svcSel.appendChild(og);
+  });
+
+  var day = document.getElementById('f-day');
+  var opts = [];
+  var now = new Date();
+  for (var i = 1; i <= 7; i++) {
+    var d = new Date(now); d.setDate(now.getDate() + i);
+    opts.push('<option>' + d.toLocaleDateString('ru-RU', {weekday:'long', day:'numeric', month:'long'}) + '</option>');
+  }
+  day.innerHTML = opts.join('');
+
+  function upd(){
+    var name = document.getElementById('f-name').value || '(имя)';
+    var phone = document.getElementById('f-phone').value || '(телефон)';
+    document.getElementById('preview').textContent =
+      'Здравствуйте! Хочу записаться к Елене в зоосалон «Пёсовая»: ' + svcSel.value +
+      '. Питомец: ' + document.getElementById('f-pet').value +
+      '. День: ' + day.value + ', время: ' + document.getElementById('f-time').value +
+      '. ' + name + ', ' + phone;
+  }
+  ['f-svc','f-pet','f-day','f-time','f-name','f-phone'].forEach(function(id){
+    document.getElementById(id).addEventListener('input', upd);
+    document.getElementById(id).addEventListener('change', upd);
+  });
+  upd();
+  window.copyRequest = function(){
+    var text = document.getElementById('preview').textContent;
+    if (navigator.clipboard) { navigator.clipboard.writeText(text); }
+    var b = document.querySelector('.book-actions .btn');
+    b.textContent = 'Скопировано - вставьте в сообщение';
+    setTimeout(function(){ b.textContent = 'Скопировать заявку'; }, 2500);
+  };
+
+  /* породы */
+  var BREEDS = [
+    ['Померанский шпиц','assets/work-spitz.webp','модельная стрижка, купание и укладка'],
+    ['Корги','assets/work-corgi.webp','подчистка по стандарту породы'],
+    ['Йоркширский терьер','assets/work-york.webp','модельная стрижка'],
+    ['Пудель','assets/work-poodle.webp','гигиена и стрижка'],
+    ['Мопс','assets/work-pug.webp','линька и чистка складок'],
+    ['Ши-тцу','assets/work-shihtzu.webp','длинная шерсть и бантики'],
+    ['Мальтипу','assets/work-maltipu.webp','комплексная стрижка'],
+    ['Чихуахуа','assets/work-chih.webp','гигиена и купание'],
+    ['Французский бульдог','assets/work-bulldog.webp','линька и уход за шерстью']
+  ];
+  var list = document.getElementById('breed-list');
+  var img = document.getElementById('breed-img');
+  var cap = document.getElementById('breed-cap');
+  BREEDS.forEach(function(b, i){
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'breed-btn' + (i === 0 ? ' on' : '');
+    btn.textContent = b[0];
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('.breed-btn').forEach(function(x){ x.classList.remove('on'); });
+      btn.classList.add('on');
+      img.src = b[1];
+      img.alt = 'Работа грумера: ' + b[0];
+      cap.innerHTML = '<b>' + b[0] + '</b> - ' + b[2];
+    });
+    list.appendChild(btn);
+  });
+})();
+</script>
+</body>
+</html>
