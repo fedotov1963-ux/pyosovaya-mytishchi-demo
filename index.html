@@ -62,44 +62,6 @@ a{color:var(--accent)}
 .preview{background:var(--bg);border:1.5px dashed var(--line);border-radius:12px;padding:12px;font-size:13.5px;color:var(--muted);margin-top:12px;min-height:52px}
 .book-actions{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
 
-/* мастер записи */
-.wiz .steps{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-bottom:14px}
-.wiz .st{font-size:12.5px;color:var(--muted);background:var(--bg);border:1.5px solid var(--line);border-radius:999px;padding:5px 12px}
-.wiz .st.on{color:var(--accent);border-color:var(--accent);font-weight:600;background:#e8f0fa}
-.wpane{min-height:220px}
-.wfoot{display:flex;gap:10px;margin-top:14px;justify-content:center}
-.mgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.mcard{display:flex;gap:10px;align-items:center;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:10px;cursor:pointer;font-family:inherit;transition:border-color .15s ease}
-.mcard:hover{border-color:var(--accent)}
-.mcard.on{border-color:var(--accent);background:#e8f0fa}
-.mcard img{width:56px;height:56px;border-radius:50%;object-fit:cover;border:1.5px solid var(--line);flex-shrink:0}
-.mcard .nm{font-weight:600;font-size:14.5px;color:var(--text)}
-.mcard .rl{font-size:12.5px;color:var(--muted)}
-.mcard .rt{font-size:12.5px;color:var(--accent2);font-weight:600}
-.svc-search{width:100%;padding:11px 12px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:14.5px;font-family:inherit;margin-bottom:10px}
-.svc-search:focus{outline:none;border-color:var(--accent)}
-.svcs{background:#fff;border:1.5px solid var(--line);border-radius:14px;max-height:300px;overflow-y:auto}
-.svcg{position:sticky;top:0;background:#f4f7fb;font-size:12.5px;font-weight:600;color:var(--muted);padding:7px 12px;border-bottom:1px solid var(--line)}
-.svc{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;text-align:left;background:#fff;border:none;border-bottom:1px solid var(--line);padding:10px 12px;cursor:pointer;font-family:inherit;font-size:14px;color:var(--text)}
-.svc:hover{background:#e8f0fa}
-.svc.on{background:#e8f0fa;box-shadow:inset 3px 0 0 var(--accent)}
-.svc .pr{color:var(--muted);font-size:12.5px;white-space:nowrap}
-.svc .tm{color:var(--muted);font-size:12px}
-.days{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px;margin-bottom:12px}
-.day{flex:0 0 auto;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:8px 13px;text-align:center;cursor:pointer;font-family:inherit;font-size:13px;color:var(--text)}
-.day small{display:block;color:var(--muted);font-size:11.5px}
-.day.on{border-color:var(--accent);background:#e8f0fa;font-weight:600}
-.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(74px,1fr));gap:8px}
-.slot{background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:9px 4px;text-align:center;font-family:inherit;font-size:14px;color:var(--text);cursor:pointer}
-.slot.on{border-color:var(--accent);background:#e8f0fa;font-weight:600}
-.slot.busy{background:var(--bg);color:#a9b6c2;border-style:dashed;cursor:not-allowed;text-decoration:line-through}
-.slots-cap{font-size:12.5px;color:var(--muted);margin-top:10px;text-align:center}
-.wiz input{width:100%;padding:11px 12px;border-radius:12px;border:1.5px solid var(--line);background:#fff;color:var(--text);font-size:14.5px;font-family:inherit}
-.wiz input:focus{outline:none;border-color:var(--accent)}
-.wfields{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.wdone{text-align:center;padding:14px 6px}
-.wdone .ok{display:inline-flex;width:64px;height:64px;border-radius:50%;background:#e8f0fa;border:2px solid var(--accent);align-items:center;justify-content:center;font-size:30px;color:var(--accent);margin-bottom:12px}
-
 /* заголовки секций */
 h2.title{font-size:32px;margin-bottom:8px;text-align:center}
 p.sub{color:var(--muted);margin-bottom:30px;max-width:640px;text-align:center;margin-left:auto;margin-right:auto}
@@ -127,14 +89,6 @@ p.sub{color:var(--muted);margin-bottom:30px;max-width:640px;text-align:center;ma
 .master-big h3{font-size:26px;color:var(--accent);margin-bottom:4px;text-align:center}
 .master-big .m-spec{font-size:14px;font-weight:600;margin-bottom:12px;text-align:center}
 .master-big p{font-size:14.5px;color:var(--muted);margin-bottom:10px}
-
-/* наши мастера */
-.team{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.tm-card{background:var(--card);border:1.5px solid var(--line);border-radius:var(--radius);padding:18px;text-align:center;box-shadow:var(--shadow)}
-.tm-card img{width:110px;height:110px;border-radius:50%;object-fit:cover;border:2px solid var(--line);margin:0 auto 12px}
-.tm-card h3{font-size:18px;color:var(--accent);margin-bottom:2px;text-align:center}
-.tm-card .rl{font-size:13.5px;font-weight:600;margin-bottom:6px}
-.tm-card .rt{font-size:13px;color:var(--muted)}
 
 /* салон */
 .photos{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
@@ -193,7 +147,6 @@ footer{padding:26px 0 100px;text-align:center;color:var(--muted);font-size:13px}
   .breed-btn{width:auto;flex:1;min-width:120px;text-align:center}
   .reviews,.promises,.lin{grid-template-columns:1fr 1fr}
   .contacts,.master-big{grid-template-columns:1fr}
-  .team{grid-template-columns:1fr 1fr}
   .hero h1{font-size:31px}
   .photos{grid-template-columns:1fr 1fr}
 }
@@ -202,8 +155,7 @@ footer{padding:26px 0 100px;text-align:center;color:var(--muted);font-size:13px}
   .brand b{font-size:19px}
   .badge{border-radius:14px}
   .chips,.reviews,.promises,.lin{grid-template-columns:1fr}
-  .book-grid,.wfields{grid-template-columns:1fr}
-  .team{grid-template-columns:1fr 1fr}
+  .book-grid{grid-template-columns:1fr}
   section{padding:44px 0}
   .dock a{max-width:none;font-size:16px;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.25;padding:13px 8px}
   .dock a.pri{font-size:17px;letter-spacing:.02em}
@@ -230,16 +182,30 @@ footer{padding:26px 0 100px;text-align:center;color:var(--muted);font-size:13px}
     <div class="badge">★ <b>5,0</b> · 170 отзывов на Яндекс.Картах · 237 фото с грумингов</div>
     <h1>Груминг для собак и кошек в Мытищах — <em>без навязанных услуг</em></h1>
     <p class="lead">Стрижка, купание, экспресс-линька и тримминг на Тенистом бульваре, 9. Работаем ежедневно 09:00 - 20:00. Питомца можно оставить у мастера и сходить по делам.</p>
-    <form class="book wiz" id="zapis" onsubmit="return false">
+    <form class="book" id="zapis" onsubmit="return false">
       <h3>Онлайн-запись</h3>
-      <div class="who">Мастер, услуга и время - в четыре шага. Заявка уходит сразу, перезвоним для подтверждения.</div>
-      <div class="steps" id="steps">
-        <span class="st on">1 · Мастер</span><span class="st">2 · Услуга</span><span class="st">3 · Дата и время</span><span class="st">4 · Контакты</span>
+      <div class="who">Мастер: <b>Елена</b>. В отзывах хозяева пишут, что она находит подход даже к самым непоседливым питомцам. Запись онлайн - через Dikidi, за 30 секунд.</div>
+      <div class="book-grid">
+        <select id="f-svc" class="full"></select>
+        <select id="f-pet">
+          <option>Собака</option>
+          <option>Кошка</option>
+          <option>Другой питомец</option>
+        </select>
+        <select id="f-day"></select>
+        <select id="f-time">
+          <option>09:00</option><option>10:00</option><option>11:00</option><option>12:00</option>
+          <option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option>
+          <option>17:00</option><option>18:00</option><option>19:00</option>
+        </select>
+        <input id="f-name" type="text" placeholder="Ваше имя" autocomplete="name">
+        <input id="f-phone" type="tel" placeholder="Телефон +7" autocomplete="tel" class="full">
       </div>
-      <div class="wpane" id="wpane"></div>
-      <div class="wfoot">
-        <button class="btn ghost" type="button" id="wback">Назад</button>
-        <button class="btn" type="button" id="wnext">Далее</button>
+      <div class="preview" id="preview"></div>
+      <div class="book-actions">
+        <a class="btn" href="https://dikidi.ru/1309158" target="_blank" rel="noopener">Записаться онлайн · Dikidi</a>
+        <button class="btn ghost" type="button" onclick="copyRequest()">Скопировать заявку</button>
+        <a class="btn ghost" href="tel:+79267771797">Позвонить</a>
       </div>
     </form>
   </div>
@@ -285,14 +251,12 @@ footer{padding:26px 0 100px;text-align:center;color:var(--muted);font-size:13px}
 
 <section class="wrap">
   <h2 class="title">Стоимость</h2>
-  <p class="sub">Реальные цены из онлайн-записи салона. Точную стоимость мастер называет до начала работ - в отзывах хозяева отмечают, что цена приятно удивляет.</p>
+  <p class="sub">Цена зависит от породы, размера питомца и состояния шерсти. Мастер называет точную стоимость до начала работ - в отзывах хозяева отмечают, что цена приятно удивляет.</p>
   <div class="chips" style="grid-template-columns:1fr 1fr">
-    <div class="chip"><b>Комплексный груминг</b> · стрижка, купание, гигиена - от 3 300 ₽ (2-4 ч)</div>
-    <div class="chip"><b>Мытьё</b> · купание на профессиональной косметике - от 3 300 ₽</div>
-    <div class="chip"><b>Консультация зоопсихолога</b> - от 500 ₽ (30 мин)</div>
-    <div class="chip"><b>Полный прайс</b> · 122 услуги по породам - в форме онлайн-записи выше</div>
+    <div class="chip"><b>Собаки</b> · стрижка, линька, тримминг - от уточнить у мастера по породе</div>
+    <div class="chip"><b>Кошки</b> · стрижка, купание, вычесывание - от уточнить у мастера</div>
   </div>
-  <p style="margin-top:16px;font-size:14px;color:var(--muted);text-align:center">Цена зависит от породы, размера питомца и состояния шерсти. Окончательную стоимость назовём до груминга - без сюрпризов.</p>
+  <p style="margin-top:16px;font-size:14px;color:var(--muted);text-align:center">Точную цену под вашу задачу назовём при записи по телефону <a href="tel:+79267771797">+7 (926) 777-17-97</a> - до начала груминга, без сюрпризов.</p>
 </section>
 
 <section class="wrap">
@@ -312,7 +276,7 @@ footer{padding:26px 0 100px;text-align:center;color:var(--muted);font-size:13px}
 
 <section class="wrap">
   <h2 class="title">Мастер</h2>
-  <p class="sub">К Елене записываются постоянные клиенты - в отзывах её называют «мастером с большой буквы». Рядом с ней работает команда из пяти специалистов.</p>
+  <p class="sub">В салоне один мастер - каждый питомец на приёме у Елены, а не «к кому попадёте».</p>
   <div class="master-big">
     <div class="photo"><img src="assets/master.webp" alt="Елена - мастер и владелица зоосалона «Пёсовая»"></div>
     <div>
@@ -323,12 +287,6 @@ footer{padding:26px 0 100px;text-align:center;color:var(--muted);font-size:13px}
       <p>Бонус, отмеченный в отзывах, - фотографии питомца до и после процедур.</p>
     </div>
   </div>
-</section>
-
-<section class="wrap">
-  <h2 class="title">Наши мастера</h2>
-  <p class="sub">Команда салона - с реальными ролями и оценками из онлайн-записи. Выберите мастера в форме записи выше.</p>
-  <div class="team" id="team"></div>
 </section>
 
 <section class="wrap">
@@ -394,7 +352,7 @@ footer{padding:26px 0 100px;text-align:center;color:var(--muted);font-size:13px}
   <div class="faq">
     <details>
       <summary>Как записаться?</summary>
-      <p>Через форму онлайн-записи на этой странице: выберите мастера, услугу, день и время - заявка уйдёт сразу, перезвоним для подтверждения. Или по телефону +7 (926) 777-17-97.</p>
+      <p>По телефону +7 (926) 777-17-97 или онлайн через Dikidi - кнопка «Записаться онлайн» выше открывает живую запись салона: выбираете услугу, день и время, приходите. Можно и через форму на странице: заявка скопируется готовым сообщением.</p>
     </details>
     <details>
       <summary>Можно оставить питомца и уйти по делам?</summary>
@@ -407,10 +365,6 @@ footer{padding:26px 0 100px;text-align:center;color:var(--muted);font-size:13px}
     <details>
       <summary>Берёте ли кошек и крупных собак?</summary>
       <p>Да, работаем и с кошками, и с собаками любого размера - от чихуахуа до овчарок. Непосед и «кусачек» не отгоняем: Елена находит подход к любому характеру.</p>
-    </details>
-    <details>
-      <summary>Можно записаться к конкретному мастеру?</summary>
-      <p>Да. В форме онлайн-записи выбирайте мастера на первом шаге - к Елене, Алёне, Елизавете, Маргарите, Виктории или любому свободному специалисту.</p>
     </details>
     <details>
       <summary>Где вы находитесь и когда работаете?</summary>
@@ -446,236 +400,77 @@ footer{padding:26px 0 100px;text-align:center;color:var(--muted);font-size:13px}
 
 <div class="dock">
   <a class="pri" href="tel:+79267771797">Позвонить</a>
-  <a href="#zapis">Записаться</a>
+  <a href="#zapis">Скопировать заявку</a>
 </div>
 
-<script src="assets/dikidi-data.js?v=1"></script>
 <script>
 (function(){
-  /* ===== мастер онлайн-записи: мастер -> услуга -> дата/время -> контакты ===== */
-  var MASTERS = window.DIKIDI.masters;
-  var SERVICES = window.DIKIDI.services;
-  var state = { step: 1, master: null, svc: null, day: null, time: null, name: '', phone: '', sent: false };
-  var pane = document.getElementById('wpane');
-  var btnBack = document.getElementById('wback');
-  var btnNext = document.getElementById('wnext');
-
-  function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
-  function h32(str){
-    var h = 2166136261;
-    for (var i = 0; i < str.length; i++){ h ^= str.charCodeAt(i); h = (h * 16777619) >>> 0; }
-    return h;
-  }
-  /* слоты 09:00-19:00, занятость по хешу дата+мастер; гарантия минимум 5 свободных */
-  function slotsFor(dayKey){
-    var out = [];
-    for (var hh = 9; hh <= 19; hh++){
-      var t = (hh < 10 ? '0' : '') + hh + ':00';
-      var busy = (h32(dayKey + '|' + t) % 100) < 33;
-      out.push({ t: t, busy: busy });
-    }
-    var free = out.filter(function(s){ return !s.busy; }).length;
-    var i = 0;
-    while (free < 5 && i < out.length){
-      if (out[i].busy){ out[i].busy = false; free++; }
-      i++;
-    }
-    return out;
-  }
-  function dayList(){
-    var arr = [], now = new Date();
-    for (var i = 1; i <= 14; i++){
-      var d = new Date(now); d.setDate(now.getDate() + i);
-      arr.push({
-        key: d.toISOString().slice(0,10),
-        wd: d.toLocaleDateString('ru-RU',{weekday:'short'}),
-        dm: d.toLocaleDateString('ru-RU',{day:'numeric',month:'long'})
-      });
-    }
-    return arr;
-  }
-  function svcLabel(){ return state.svc ? state.svc.n + ' (' + state.svc.p + ', ' + state.svc.t + ')' : '—'; }
-  function masterLabel(){ return state.master ? state.master.name + ', ' + state.master.role : 'Любой мастер'; }
-  function dayLabel(){
-    if (!state.day) return '—';
-    var d = dayList().filter(function(x){ return x.key === state.day; })[0];
-    return d ? d.dm : state.day;
-  }
-  function summaryText(){
-    return 'Здравствуйте! Хочу записаться в зоосалон «Пёсовая». Мастер: ' + masterLabel() +
-      '. Услуга: ' + svcLabel() + '. День: ' + dayLabel() + ', время: ' + (state.time || '—') +
-      '. ' + (state.name || '(имя)') + ', ' + (state.phone || '(телефон)');
-  }
-
-  function render(){
-    var st = document.querySelectorAll('#steps .st');
-    st.forEach(function(el, i){ el.classList.toggle('on', i + 1 === state.step || (state.step === 5 && i === 3)); });
-    btnBack.style.visibility = state.step === 1 || state.step === 5 ? 'hidden' : 'visible';
-    if (state.step === 5){
-      btnNext.style.display = 'none';
-      pane.innerHTML = '<div class="wdone"><div class="ok">✓</div>' +
-        '<h3>Заявка отправлена</h3>' +
-        '<p style="color:var(--muted);font-size:14px;margin-top:6px">Мастер: <b>' + esc(masterLabel()) + '</b><br>Услуга: ' + esc(svcLabel()) + '<br>День: ' + esc(dayLabel()) + ', время: ' + esc(state.time || '—') + '</p>' +
-        (state.sentOk === false ? '<p style="color:#b3261e;font-size:13.5px;margin-top:8px">Заявка не доставлена автоматически (проверьте связь) - позвоните нам или скопируйте текст заявки.</p>' : '') +
-        '<p style="color:var(--muted);font-size:13px;margin-top:10px">Перезвоним для подтверждения. Это демо-страница записи.</p>' +
-        '<div class="book-actions" style="justify-content:center"><button class="btn ghost" type="button" onclick="copyRequest()">Скопировать заявку</button>' +
-        '<a class="btn ghost" href="tel:+79267771797">Позвонить</a></div></div>';
-      return;
-    }
-    btnNext.style.display = '';
-    if (state.step === 1){
-      var h = '<div class="mgrid"><button type="button" class="mcard' + (state.master === null ? ' on' : '') + '" data-any="1">' +
-        '<img src="assets/logo.webp" alt="Любой мастер зоосалона «Пёсовая»">' +
-        '<span><span class="nm">Любой мастер</span><br><span class="rl">Запишем к первому свободному специалисту</span></span></button>';
-      MASTERS.forEach(function(m){
-        h += '<button type="button" class="mcard' + (state.master && state.master.id === m.id ? ' on' : '') + '" data-id="' + m.id + '">' +
-          '<img src="assets/m-' + m.id + '.webp" alt="' + esc(m.name) + ' - ' + esc(m.role) + '">' +
-          '<span><span class="nm">' + esc(m.name) + '</span><br><span class="rl">' + esc(m.role) + '</span><br>' +
-          (m.no_rating ? '<span class="rl">Нет оценок</span>' : '<span class="rt">★ ' + m.rating + ' (' + m.reviews + ' оценок)</span>') +
-          '</span></button>';
-      });
-      pane.innerHTML = h + '</div>';
-      pane.querySelectorAll('.mcard').forEach(function(b){
-        b.addEventListener('click', function(){
-          state.master = b.hasAttribute('data-any') ? null : MASTERS.filter(function(m){ return m.id === b.getAttribute('data-id'); })[0];
-          render();
-        });
-      });
-      btnNext.textContent = 'Далее';
-    }
-    if (state.step === 2){
-      pane.innerHTML = '<input class="svc-search" id="svc-q" type="text" placeholder="Найти услугу или породу - например, шпиц или мытьё">' +
-        '<div class="svcs" id="svc-list"></div>';
-      function drawSvc(q){
-        q = (q || '').toLowerCase();
-        var groups = [], lastG = null;
-        SERVICES.forEach(function(s){
-          if (q && s.n.toLowerCase().indexOf(q) === -1) return;
-          if (s.g !== lastG){ groups.push({ g: s.g, items: [] }); lastG = s.g; }
-          groups[groups.length - 1].items.push(s);
-        });
-        var h = '';
-        groups.forEach(function(gr){
-          h += '<div class="svcg">' + esc(gr.g) + '</div>';
-          gr.items.forEach(function(s){
-            h += '<button type="button" class="svc' + (state.svc && state.svc.n === s.n ? ' on' : '') + '" data-n="' + esc(s.n) + '">' +
-              '<span>' + esc(s.n) + ' <span class="tm">· ' + esc(s.t) + '</span></span>' +
-              '<span class="pr">' + esc(s.p) + '</span></button>';
-          });
-        });
-        document.getElementById('svc-list').innerHTML = h || '<div style="padding:14px;color:var(--muted);font-size:14px">Ничего не нашлось - попробуйте другой запрос</div>';
-        document.querySelectorAll('#svc-list .svc').forEach(function(b){
-          b.addEventListener('click', function(){
-            var n = b.getAttribute('data-n');
-            state.svc = SERVICES.filter(function(s){ return s.n === n; })[0];
-            render();
-          });
-        });
-      }
-      drawSvc('');
-      document.getElementById('svc-q').addEventListener('input', function(e){ drawSvc(e.target.value); });
-      btnNext.textContent = 'Далее';
-    }
-    if (state.step === 3){
-      var days = dayList();
-      if (!state.day) state.day = days[0].key;
-      var masterKey = state.master ? state.master.id : 'any';
-      var slots = slotsFor(state.day + '|' + masterKey);
-      var dh = '';
-      days.forEach(function(d){
-        dh += '<button type="button" class="day' + (state.day === d.key ? ' on' : '') + '" data-k="' + d.key + '">' + esc(d.wd) + '<small>' + esc(d.dm) + '</small></button>';
-      });
-      var sh = '';
-      slots.forEach(function(s){
-        sh += '<button type="button" class="slot' + (s.busy ? ' busy' : '') + (state.time === s.t && !s.busy ? ' on' : '') + '" data-t="' + s.t + '"' + (s.busy ? ' disabled' : '') + '>' + s.t + '</button>';
-      });
-      var freeN = slots.filter(function(s){ return !s.busy; }).length;
-      pane.innerHTML = '<div class="days">' + dh + '</div><div class="slots">' + sh + '</div>' +
-        '<div class="slots-cap">Свободно ' + freeN + ' из ' + slots.length + ' · работаем ежедневно 09:00 - 20:00</div>';
-      pane.querySelectorAll('.day').forEach(function(b){
-        b.addEventListener('click', function(){ state.day = b.getAttribute('data-k'); state.time = null; render(); });
-      });
-      pane.querySelectorAll('.slot:not(.busy)').forEach(function(b){
-        b.addEventListener('click', function(){ state.time = b.getAttribute('data-t'); render(); });
-      });
-      btnNext.textContent = 'Далее';
-    }
-    if (state.step === 4){
-      pane.innerHTML = '<div class="wfields">' +
-        '<input id="f-name" type="text" placeholder="Ваше имя" autocomplete="name" value="' + esc(state.name) + '">' +
-        '<input id="f-phone" type="tel" placeholder="Телефон +7" autocomplete="tel" value="' + esc(state.phone) + '">' +
-        '</div>' +
-        '<div class="preview" style="margin-top:12px">' + esc(summaryText()) + '</div>';
-      document.getElementById('f-name').addEventListener('input', function(e){ state.name = e.target.value; render(); });
-      document.getElementById('f-phone').addEventListener('input', function(e){ state.phone = e.target.value; render(); });
-      btnNext.textContent = 'Отправить заявку';
-    }
-  }
-
-  btnBack.addEventListener('click', function(){ if (state.step > 1 && state.step < 5){ state.step--; render(); } });
-  btnNext.addEventListener('click', function(){
-    if (state.step === 2 && !state.svc){ btnNext.textContent = 'Выберите услугу'; return; }
-    if (state.step === 3 && !state.time){ btnNext.textContent = 'Выберите время'; return; }
-    if (state.step === 4){
-      state.name = document.getElementById('f-name').value.trim();
-      state.phone = document.getElementById('f-phone').value.trim();
-      if (!state.name || !state.phone){ btnNext.textContent = 'Заполните имя и телефон'; return; }
-      sendLead();
-      return;
-    }
-    state.step++;
-    render();
+  var SERVICES = [
+    {g:'Стрижка', items:[
+      ['Стрижка собаки (модельная по породе)',''],
+      ['Стрижка собаки под машинку',''],
+      ['Стрижка кошки',''],
+      ['Стрижка щенка','']
+    ]},
+    {g:'Уход и гигиена', items:[
+      ['Экспресс-линька',''],
+      ['Тримминг',''],
+      ['Купание на профессиональной косметике',''],
+      ['Уборка колтунов',''],
+      ['Чистка ушей',''],
+      ['Подстригание когтей',''],
+      ['Чистка зубов',''],
+      ['Окантовка лапок','']
+    ]},
+    {g:'Комплексно', items:[
+      ['Комплекс (стрижка + купание + гигиена)',''],
+      ['SPA-уход',''],
+      ['Креативный груминг',''],
+      ['Другое (уточню в сообщении)','']
+    ]}
+  ];
+  var svcSel = document.getElementById('f-svc');
+  SERVICES.forEach(function(cat){
+    var og = document.createElement('optgroup');
+    og.label = cat.g;
+    cat.items.forEach(function(it){
+      var o = document.createElement('option');
+      o.textContent = it[0];
+      og.appendChild(o);
+    });
+    svcSel.appendChild(og);
   });
 
-  /* отправка заявки в MAX через приёмник */
-  var LEAD_API = 'https://fvkowtiv2ukee.kimi.place/api/lead';
-  var FORM_KEY = 'pk-4361646e8efae486';
-  window.sendLead = function(){
-    btnNext.disabled = true; btnNext.textContent = 'Отправляем...';
-    var ctl = new AbortController();
-    var timer = setTimeout(function(){ ctl.abort(); }, 6000);
-    fetch(LEAD_API, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'X-Form-Key': FORM_KEY },
-      signal: ctl.signal,
-      body: JSON.stringify({
-        name: state.name,
-        phone: state.phone,
-        service: state.svc.n + ' (' + state.svc.p + ')',
-        comment: 'Мастер: ' + masterLabel() + '. День: ' + dayLabel() + ', время: ' + state.time + '. Длительность: ' + state.svc.t,
-        source: 'pyosovaya-demo'
-      })
-    }).then(function(r){ return r.json().then(function(j){ return { s: r.status, j: j }; }); })
-      .then(function(res){
-        clearTimeout(timer);
-        btnNext.disabled = false;
-        state.sentOk = (res.s === 200 && res.j.ok);
-        state.step = 5; render();
-      })
-      .catch(function(){ clearTimeout(timer); btnNext.disabled = false; state.sentOk = false; state.step = 5; render(); });
-  };
+  var day = document.getElementById('f-day');
+  var opts = [];
+  var now = new Date();
+  for (var i = 1; i <= 7; i++) {
+    var d = new Date(now); d.setDate(now.getDate() + i);
+    opts.push('<option>' + d.toLocaleDateString('ru-RU', {weekday:'long', day:'numeric', month:'long'}) + '</option>');
+  }
+  day.innerHTML = opts.join('');
 
+  function upd(){
+    var name = document.getElementById('f-name').value || '(имя)';
+    var phone = document.getElementById('f-phone').value || '(телефон)';
+    document.getElementById('preview').textContent =
+      'Здравствуйте! Хочу записаться к Елене в зоосалон «Пёсовая»: ' + svcSel.value +
+      '. Питомец: ' + document.getElementById('f-pet').value +
+      '. День: ' + day.value + ', время: ' + document.getElementById('f-time').value +
+      '. ' + name + ', ' + phone;
+  }
+  ['f-svc','f-pet','f-day','f-time','f-name','f-phone'].forEach(function(id){
+    document.getElementById(id).addEventListener('input', upd);
+    document.getElementById(id).addEventListener('change', upd);
+  });
+  upd();
   window.copyRequest = function(){
-    var text = state.step === 5 ? summaryText() : document.querySelector('#zapis .preview').textContent;
+    var text = document.getElementById('preview').textContent;
     if (navigator.clipboard) { navigator.clipboard.writeText(text); }
-    var b = (window.event && window.event.target && window.event.target.tagName === 'BUTTON') ? window.event.target : null;
-    if (b){ b.textContent = 'Скопировано - вставьте в сообщение'; }
+    var b = document.querySelector('.book-actions .btn');
+    b.textContent = 'Скопировано - вставьте в сообщение';
+    setTimeout(function(){ b.textContent = 'Скопировать заявку'; }, 2500);
   };
-
-  render();
-
-  /* наши мастера - карточки из данных Dikidi */
-  (function(){
-    var team = document.getElementById('team');
-    if (!team) return;
-    var h = '';
-    MASTERS.forEach(function(m){
-      h += '<div class="tm-card"><img src="assets/m-' + m.id + '.webp" alt="' + esc(m.name) + ' - ' + esc(m.role) + '">' +
-        '<h3>' + esc(m.name) + '</h3><div class="rl">' + esc(m.role) + '</div>' +
-        '<div class="rt">' + (m.no_rating ? 'Оценок пока нет' : '★ ' + m.rating + ' · ' + m.reviews + ' оценок') + '</div></div>';
-    });
-    team.innerHTML = h;
-  })();
 
   /* породы */
   var BREEDS = [
