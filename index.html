@@ -192,6 +192,7 @@ footer{padding:26px 0 100px;text-align:center;color:var(--muted);font-size:13px}
           <option>Кошка</option>
           <option>Другой питомец</option>
         </select>
+        <select id="f-breed"></select>
         <select id="f-day"></select>
         <select id="f-time">
           <option>09:00</option><option>10:00</option><option>11:00</option><option>12:00</option>
@@ -441,6 +442,26 @@ footer{padding:26px 0 100px;text-align:center;color:var(--muted);font-size:13px}
     svcSel.appendChild(og);
   });
 
+  /* породы для заявки */
+  var BREEDS_DOG = ['Не знаю породу','Померанский шпиц','Вельш-корги пемброк','Йоркширский терьер','Чихуахуа','Той-пудель','Мальтипу','Лабрадор-ретривер','Золотистый ретривер','Французский бульдог','Немецкая овчарка','Сибирский хаски','Ши-тцу','Мопс','Такса','Бигль','Кавказская овчарка','Джек-рассел-терьер','Бишон-фризе','Китайская хохлатая','Американский кокер-спаниель','Стаффордширский терьер','Ротвейлер','Самоед','Акита','Миниатюрный шнауцер','Чау-чау','Доберман','Другая порода'];
+  var BREEDS_CAT = ['Не знаю породу','Британская короткошёрстная','Шотландская вислоухая','Мейн-кун','Канадский сфинкс','Русская голубая','Сибирская','Бенгальская','Персидская','Абиссинская','Ориентальная','Донской сфинкс','Невская маскарадная','Экзотическая короткошёрстная','Манчкин','Норвежская лесная','Другая порода'];
+  var BREEDS_OTHER = ['Не знаю породу','Другая порода'];
+  var breedSel = document.getElementById('f-breed');
+  var petSel = document.getElementById('f-pet');
+  function fillBreeds(keep){
+    var pet = petSel.value;
+    var list = pet === 'Собака' ? BREEDS_DOG : (pet === 'Кошка' ? BREEDS_CAT : BREEDS_OTHER);
+    var prev = keep && breedSel.value;
+    breedSel.innerHTML = '';
+    list.forEach(function(b){
+      var o = document.createElement('option');
+      o.textContent = b;
+      breedSel.appendChild(o);
+    });
+    if (prev && list.indexOf(prev) !== -1) breedSel.value = prev;
+  }
+  fillBreeds(false);
+
   var day = document.getElementById('f-day');
   var opts = [];
   var now = new Date();
@@ -455,11 +476,13 @@ footer{padding:26px 0 100px;text-align:center;color:var(--muted);font-size:13px}
     var phone = document.getElementById('f-phone').value || '(телефон)';
     document.getElementById('preview').textContent =
       'Здравствуйте! Хочу записаться к Елене в зоосалон «Пёсовая»: ' + svcSel.value +
-      '. Питомец: ' + document.getElementById('f-pet').value +
+      '. Питомец: ' + petSel.value +
+      (petSel.value === 'Другой питомец' ? '' : ', порода: ' + breedSel.value) +
       '. День: ' + day.value + ', время: ' + document.getElementById('f-time').value +
       '. ' + name + ', ' + phone;
   }
-  ['f-svc','f-pet','f-day','f-time','f-name','f-phone'].forEach(function(id){
+  petSel.addEventListener('change', function(){ fillBreeds(true); });
+  ['f-svc','f-pet','f-breed','f-day','f-time','f-name','f-phone'].forEach(function(id){
     document.getElementById(id).addEventListener('input', upd);
     document.getElementById(id).addEventListener('change', upd);
   });
