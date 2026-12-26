@@ -37,6 +37,7 @@ a{color:var(--accent)}
 .btn{display:inline-block;padding:12px 24px;border-radius:999px;background:var(--accent);color:var(--accent-ink);font-weight:600;font-size:15px;text-decoration:none;border:none;cursor:pointer;font-family:inherit;transition:transform .15s ease,box-shadow .15s ease}
 .btn:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(31,95,168,.25)}
 .btn.ghost{background:#fff;border:1.5px solid var(--accent);color:var(--accent)}
+.btn.off{opacity:.55;cursor:default;pointer-events:none}
 
 /* hero */
 .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding:44px 0 56px}
@@ -204,7 +205,7 @@ footer{padding:26px 0 100px;text-align:center;color:var(--muted);font-size:13px}
       </div>
       <div class="preview" id="preview"></div>
       <div class="book-actions">
-        <a class="btn" href="https://dikidi.ru/1309158" target="_blank" rel="noopener">Записаться онлайн · Dikidi</a>
+        <span class="btn off">Записаться онлайн · Dikidi</span>
         <button class="btn ghost" type="button" onclick="copyRequest()">Скопировать заявку</button>
         <a class="btn ghost" href="tel:+79267771797">Позвонить</a>
       </div>
@@ -490,7 +491,7 @@ footer{padding:26px 0 100px;text-align:center;color:var(--muted);font-size:13px}
   window.copyRequest = function(){
     var text = document.getElementById('preview').textContent;
     if (navigator.clipboard) { navigator.clipboard.writeText(text); }
-    var b = document.querySelector('.book-actions .btn');
+    var b = document.querySelector('.book-actions .btn.ghost');
     b.textContent = 'Скопировано - вставьте в сообщение';
     setTimeout(function(){ b.textContent = 'Скопировать заявку'; }, 2500);
   };
